@@ -1,0 +1,13 @@
+# Test runs at the manuscript's code version, from code/sim, each shard or suite under its own memory cap:
+# systemd-run --user --scope -q -p MemoryMax=3G -p MemorySwapMax=0 env OMP_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 ~/venv/bin/python -m pytest -q -rfE -p no:cacheprovider -m <markers> <files>
+# The quick suite ran in a clean clone of 21e245ba (2026-11-26) in four shards of test files; the code under code/ is
+# unchanged after it except the records code/sim/out/figs/floats_heights_ms7.json and rebuild.json. The reproduction
+# tests ran in a clean clone of 5c549d3c (2026-11-27).
+
+## [quick] -m "not needs_raw and not needs_ms2_checks and not needs_ms3_out and not needs_ms4_out and not needs_ms5_out and not needs_ms5b_out", 4 shards
+shards: 588 passed, 53 deselected; 607 passed, 37 deselected; 677 passed, 12 deselected; 495 passed, 5 deselected
+2367 passed, 107 deselected
+exit 0
+## [needs_ms2_checks] -m needs_ms2_checks tests
+9 passed, 2465 deselected
+exit 0

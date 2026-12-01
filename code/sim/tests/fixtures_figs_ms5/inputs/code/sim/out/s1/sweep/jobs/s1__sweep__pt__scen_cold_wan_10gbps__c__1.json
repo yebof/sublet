@@ -1,0 +1,66 @@
+{
+ "job": "s1:sweep:pt=scen_cold_wan_10gbps:c=1",
+ "exp": "s1",
+ "kind": "pool",
+ "params": {
+  "part": "sweep",
+  "kind": "sweep",
+  "point": "scen_cold_wan_10gbps",
+  "row": "load_scenario",
+  "c": 1,
+  "tag": "Sublet",
+  "mode": "L-tr",
+  "policy_seeds": [
+   0
+  ],
+  "horizon_min": 120,
+  "limit_s": 1800
+ },
+ "status": "ok",
+ "started": "2026-11-27T06:39:33",
+ "pid": 3070913,
+ "argv": [
+  "/work/sublet/code/sim/sublet/experiments/s1.py",
+  "--job",
+  "s1:sweep:pt=scen_cold_wan_10gbps:c=1",
+  "--out",
+  "/work/fix/refresh_s1/s1/out/s1/sweep"
+ ],
+ "slots": [
+  "slot0"
+ ],
+ "milp_limit_s": null,
+ "git_revision": "b79ebf4f4dfbfbfceb2a1516bdadef1a887fb66e",
+ "versions": {
+  "python": "3.12.3",
+  "numpy": "2.4.4",
+  "scipy": "1.17.1",
+  "sublet": "0.1.0"
+ },
+ "runs": 1,
+ "errors": [],
+ "n_errors": 0,
+ "outputs": [
+  "runs/s1__sweep__pt__scen_cold_wan_10gbps__c__1.json"
+ ],
+ "result": {
+  "instance_hash": "94f310429221e76cfd5e28abaa90cacd0895f7130895ec7946f4851b7fcd44b1",
+  "bl0a_usd": 1527.7154508483445,
+  "totals": [
+   1630.040565686089
+  ],
+  "saving_pct": [
+   -6.697917127232245
+  ],
+  "t_a": [
+   18
+  ],
+  "wall_s_runs": [
+   8.756704739294946
+  ]
+ },
+ "wall_s": 10.442316758446395,
+ "peak_rss_kb": 147188,
+ "peak_rss_mb": 143.73828125,
+ "finished": "2026-11-27T06:39:43"
+}

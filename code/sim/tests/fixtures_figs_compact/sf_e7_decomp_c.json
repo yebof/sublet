@@ -1,0 +1,369 @@
+{
+ "figure": "sf_e7_decomp_c",
+ "size_in": [
+  7.1399,
+  1.9
+ ],
+ "sources": [
+  "code/sim/out/figs/sf_e7_decomp.json"
+ ],
+ "data": {
+  "keys": [
+   "sublet_v2",
+   "sublet_1way",
+   "bl1_gp",
+   "a9",
+   "cr",
+   "a9_nombb",
+   "a9_nocommit",
+   "a9_noins",
+   "a9_kstar",
+   "a9_static",
+   "bl1n",
+   "bl5n",
+   "bl5_cur",
+   "bl1"
+  ],
+  "weeks": [
+   "301",
+   "302",
+   "303",
+   "304",
+   "305",
+   "306",
+   "307",
+   "308",
+   "309",
+   "310",
+   "311",
+   "312",
+   "313",
+   "314",
+   "315",
+   "316"
+  ],
+  "panels": [
+   {
+    "letter": "a",
+    "title": "Critical-ratio renting and its ablations",
+    "keys": [
+     "a9",
+     "cr",
+     "a9_nombb",
+     "a9_nocommit",
+     "a9_noins",
+     "a9_kstar",
+     "a9_static"
+    ],
+    "symlog": 0.02
+   },
+   {
+    "letter": "b",
+    "title": "Transplants and guards",
+    "keys": [
+     "bl1",
+     "bl1n",
+     "bl1_gp",
+     "bl5_cur",
+     "bl5n",
+     "sublet_1way"
+    ],
+    "symlog": null
+   }
+  ],
+  "arrows": [
+   [
+    "bl1",
+    "bl1n"
+   ],
+   [
+    "bl1",
+    "bl1_gp"
+   ],
+   [
+    "bl5_cur",
+    "bl5n"
+   ]
+  ],
+  "bootstrap": {
+   "seed": 20261031,
+   "B": 10000
+  },
+  "clipped": [
+   {
+    "key": "sublet_1way",
+    "axis": "dr",
+    "end": "hi",
+    "value": 0.4529233295852414
+   }
+  ],
+  "coincide": [
+   [
+    "sublet_v2",
+    "a9",
+    "a9_noins"
+   ]
+  ],
+  "beyond": [
+   {
+    "key": "sublet_1way",
+    "panel": "b",
+    "weeks": [
+     "301",
+     "306",
+     "309",
+     "311",
+     "313",
+     "316"
+    ],
+    "n_weeks": 16,
+    "dr": [
+     0.4441652181033354,
+     0.5122606895011977
+    ],
+    "dw": [
+     0.21372652742422282,
+     0.29179357555726193
+    ],
+    "equal_rest": true,
+    "aborts": {
+     "all": true,
+     "n_aborted": 42,
+     "n_runs": 112
+    }
+   }
+  ],
+  "points": {
+   "sublet_v2": {
+    "tag": "Sublet",
+    "dr": {
+     "median": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 16
+    },
+    "dw": {
+     "median": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 16
+    }
+   },
+   "sublet_1way": {
+    "tag": "Sublet-1way",
+    "dr": {
+     "median": 0.0,
+     "lo": 0.0,
+     "hi": 0.4529233295852414,
+     "n": 16
+    },
+    "dw": {
+     "median": 0.0,
+     "lo": 0.0,
+     "hi": 0.2249898213778373,
+     "n": 16
+    }
+   },
+   "bl1_gp": {
+    "tag": "BL1-GP",
+    "dr": {
+     "median": 0.09256950347104648,
+     "lo": 0.0661669077615793,
+     "hi": 0.14277757046749995,
+     "n": 16
+    },
+    "dw": {
+     "median": 0.24321346009335337,
+     "lo": 0.23274382200140054,
+     "hi": 0.27712471884423684,
+     "n": 16
+    }
+   },
+   "a9": {
+    "tag": "A9",
+    "dr": {
+     "median": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 16
+    },
+    "dw": {
+     "median": 0.0,
+     "lo": -5.117856491876349e-06,
+     "hi": 0.0,
+     "n": 16
+    }
+   },
+   "cr": {
+    "tag": "CR",
+    "dr": {
+     "median": 0.02412010916053997,
+     "lo": 0.016386972817830525,
+     "hi": 0.0328106537658181,
+     "n": 16
+    },
+    "dw": {
+     "median": 0.6445457119958053,
+     "lo": 0.5685038947313563,
+     "hi": 1.0644245676883166,
+     "n": 16
+    }
+   },
+   "a9_nombb": {
+    "tag": "A9-noMBB",
+    "dr": {
+     "median": 0.0017265852517665825,
+     "lo": 0.0003808772205501354,
+     "hi": 0.0022697859061358017,
+     "n": 16
+    },
+    "dw": {
+     "median": 0.11811292195194067,
+     "lo": 0.11378978019663011,
+     "hi": 0.14227173692666606,
+     "n": 16
+    }
+   },
+   "a9_nocommit": {
+    "tag": "A9-noCommit",
+    "dr": {
+     "median": 0.0008964163101604083,
+     "lo": 0.0001859839438856925,
+     "hi": 0.006667419883877146,
+     "n": 16
+    },
+    "dw": {
+     "median": -0.012293869976638228,
+     "lo": -0.02974427972530108,
+     "hi": -0.007449360631534452,
+     "n": 16
+    }
+   },
+   "a9_noins": {
+    "tag": "A9-noIns",
+    "dr": {
+     "median": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 16
+    },
+    "dw": {
+     "median": 0.0,
+     "lo": -5.117856491876349e-06,
+     "hi": 0.0,
+     "n": 16
+    }
+   },
+   "a9_kstar": {
+    "tag": "A9-kstar",
+    "dr": {
+     "median": 0.001052690096818798,
+     "lo": -0.0001306962872451578,
+     "hi": 0.0030945519017534506,
+     "n": 16
+    },
+    "dw": {
+     "median": 0.611407124805643,
+     "lo": 0.5759467227594027,
+     "hi": 1.0261633376329535,
+     "n": 16
+    }
+   },
+   "a9_static": {
+    "tag": "A9-static",
+    "dr": {
+     "median": 0.0013675077415100656,
+     "lo": -0.00043464110316948634,
+     "hi": 0.006700375681711612,
+     "n": 16
+    },
+    "dw": {
+     "median": -0.018057057748995464,
+     "lo": -0.03989612947690263,
+     "hi": -0.00769425662721368,
+     "n": 16
+    }
+   },
+   "bl1n": {
+    "tag": "BL1N",
+    "dr": {
+     "median": 0.0647126649483929,
+     "lo": 0.05058104074581338,
+     "hi": 0.0938259041549182,
+     "n": 16
+    },
+    "dw": {
+     "median": 0.172545351152613,
+     "lo": 0.1337832792586124,
+     "hi": 0.20573667642710602,
+     "n": 16
+    }
+   },
+   "bl5n": {
+    "tag": "BL5N",
+    "dr": {
+     "median": 0.05198918318632456,
+     "lo": 0.0406879050507023,
+     "hi": 0.08154242867891459,
+     "n": 16
+    },
+    "dw": {
+     "median": 0.14054209331080497,
+     "lo": 0.11615786834237363,
+     "hi": 0.15951129537030573,
+     "n": 16
+    }
+   },
+   "bl5_cur": {
+    "tag": "BL5-cur",
+    "dr": {
+     "median": 0.08654746914002193,
+     "lo": 0.06570847922649281,
+     "hi": 0.09980267247280605,
+     "n": 16
+    },
+    "dw": {
+     "median": 0.38816598492635357,
+     "lo": 0.37215016839296444,
+     "hi": 0.5195045594882025,
+     "n": 16
+    }
+   },
+   "bl1": {
+    "tag": "BL1",
+    "dr": {
+     "median": 0.0886678716128792,
+     "lo": 0.06293281876025125,
+     "hi": 0.1035737759663582,
+     "n": 16
+    },
+    "dw": {
+     "median": 0.7899419798593692,
+     "lo": 0.7447699727380249,
+     "hi": 1.2038986718325497,
+     "n": 16
+    }
+   }
+  },
+  "labels": {
+   "x": "$\\Delta r_0$ against Sublet, L-tr",
+   "y": "$\\Delta W_0$ against Sublet",
+   "caption": "Part main (weeks 301--316, policy seed 0): ablations of critical-ratio renting, Sublet's inner policy, and transplants of its revocation layer, against Sublet. Per week, the difference from Sublet of $r_0$ under L-tr, the trace lender ($\\Delta r_0$), and of $W_0$ ($\\Delta W_0$); medians over the 16 weeks with 95\\% week-bootstrap intervals. Sublet is the origin; positive is worse. (a)~$\\Delta W_0$ linear within $\\pm0.02$, logarithmic beyond. Critical-ratio planning is the planning rule alone, with the baselines' contract choice $k^\\ast$; ``$k^\\ast$ contract'' replaces only the contract rule, which also drops the commitment rule. Critical-ratio renting and its ablation without insurance coincide with Sublet; without the commitment rule or site marking, $W_0$ is lower (median $\\Delta W_0$ $-$0.012 and $-$0.018, intervals below $0$) at a median $\\Delta r_0$ of 0.0009 and 0.0014. (b)~Arrows run from the base policy to its transplant; the notice layer is critical-ratio renting's (for RetroRenting, its contract rule and make-before-break), and Greedy + guard is greedy renting inside Sublet's guard. Sublet, one-way aborts in every run of 6 weeks (42 of 112 runs), where $\\Delta r_0$ is 0.44--0.51 and $\\Delta W_0$ 0.21--0.29, right of the drawn range; in the other 10 weeks it equals Sublet, and its interval on $\\Delta r_0$ reaches 0.45 (arrow). Per-week values: Table~\\ref{tab:e7v2-weeks}."
+  },
+  "meta": {
+   "reduced": false,
+   "inputs_sha256": {
+    "code/sim/out/figs/sf_e7_decomp.json": "9b18979e30fab1f2183262b2cb69d01c7e9910bd5085a94f100da25b1c90c2a4"
+   },
+   "base_git_revision": {
+    "main": "eb76b1602c96ac4f5fae6646085e7a37c04ab1b7",
+    "seeds": "eb76b1602c96ac4f5fae6646085e7a37c04ab1b7",
+    "second": "eb76b1602c96ac4f5fae6646085e7a37c04ab1b7",
+    "e3": "eb76b1602c96ac4f5fae6646085e7a37c04ab1b7",
+    "fam": "eb76b1602c96ac4f5fae6646085e7a37c04ab1b7",
+    "grid": "eb76b1602c96ac4f5fae6646085e7a37c04ab1b7",
+    "analysis": "eb76b1602c96ac4f5fae6646085e7a37c04ab1b7"
+   }
+  }
+ }
+}

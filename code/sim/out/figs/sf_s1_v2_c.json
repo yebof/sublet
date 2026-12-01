@@ -1,0 +1,1313 @@
+{
+ "figure": "sf_s1_v2_c",
+ "size_in": [
+  7.1399,
+  2.1
+ ],
+ "sources": [
+  "code/sim/out/figs/sf_s1_v2.json"
+ ],
+ "data": {
+  "rows": {
+   "alpha": {
+    "id": "alpha",
+    "order": 0,
+    "panel": "a",
+    "label": "$\\alpha$",
+    "lo": 0.29742316029542915,
+    "hi": 67.38559552162013,
+    "span": 67.08817236132471,
+    "zero_span": false,
+    "lo_text": "0.6",
+    "hi_text": "0.2",
+    "no_run": false,
+    "points": [
+     {
+      "name": "alpha02",
+      "label": "0.2",
+      "end_text": "0.2",
+      "median": 67.38559552162013,
+      "weeks_hold": 3,
+      "n_weeks": 4,
+      "holds": false
+     },
+     {
+      "name": "alpha03",
+      "label": "0.3",
+      "end_text": "0.3",
+      "median": 57.31363040067461,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     },
+     {
+      "name": "alpha05",
+      "label": "0.5",
+      "end_text": "0.5",
+      "median": 34.248826615840315,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     },
+     {
+      "name": "alpha06",
+      "label": "0.6",
+      "end_text": "0.6",
+      "median": 0.29742316029542915,
+      "weeks_hold": 0,
+      "n_weeks": 4,
+      "holds": false
+     }
+    ],
+    "default": {
+     "label": "0.399",
+     "median": 45.7768175277256
+    }
+   },
+   "alpha_p": {
+    "id": "alpha_p",
+    "order": 1,
+    "panel": "a",
+    "label": "$\\alpha_p$",
+    "lo": 23.48137011780721,
+    "hi": 45.866889489561075,
+    "span": 22.385519371753865,
+    "zero_span": false,
+    "lo_text": "0.6",
+    "hi_text": "1.0",
+    "no_run": false,
+    "points": [
+     {
+      "name": "alphap06",
+      "label": "0.6",
+      "end_text": "0.6",
+      "median": 23.48137011780721,
+      "weeks_hold": 0,
+      "n_weeks": 4,
+      "holds": false
+     },
+     {
+      "name": "alphap10",
+      "label": "1.0",
+      "end_text": "1.0",
+      "median": 45.866889489561075,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     }
+    ],
+    "default": {
+     "label": "0.835",
+     "median": 45.7768175277256
+    }
+   },
+   "mu": {
+    "id": "mu",
+    "order": 2,
+    "panel": "a",
+    "label": "$\\mu/\\tilde{\\beta}$",
+    "lo": 45.23656964939958,
+    "hi": 46.90724956018076,
+    "span": 1.6706799107811818,
+    "zero_span": false,
+    "lo_text": "2",
+    "hi_text": "0.2",
+    "no_run": false,
+    "points": [
+     {
+      "name": "mu0.2",
+      "label": "0.2",
+      "end_text": "0.2",
+      "median": 46.90724956018076,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     },
+     {
+      "name": "mu0.5",
+      "label": "0.5",
+      "end_text": "0.5",
+      "median": 46.561485872502544,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     },
+     {
+      "name": "mu2",
+      "label": "2",
+      "end_text": "2",
+      "median": 45.23656964939958,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     }
+    ],
+    "default": {
+     "label": "1",
+     "median": 45.7768175277256
+    }
+   },
+   "mu_split": {
+    "id": "mu_split",
+    "order": 3,
+    "panel": "a",
+    "label": "Split of $\\mu$",
+    "lo": 35.85975462025873,
+    "hi": 45.7768175277256,
+    "span": 9.917062907466871,
+    "zero_span": false,
+    "lo_text": "1",
+    "hi_text": "0",
+    "no_run": false,
+    "points": [
+     {
+      "name": "kv05",
+      "label": "0.5",
+      "end_text": "0.5",
+      "median": 41.054951803225876,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     },
+     {
+      "name": "kv10",
+      "label": "1",
+      "end_text": "1",
+      "median": 35.85975462025873,
+      "weeks_hold": 3,
+      "n_weeks": 4,
+      "holds": false
+     }
+    ],
+    "default": {
+     "label": "0",
+     "median": 45.7768175277256
+    }
+   },
+   "load_scenario": {
+    "id": "load_scenario",
+    "order": 4,
+    "panel": "a",
+    "label": "Load scenario",
+    "lo": -10.871544432202173,
+    "hi": 50.43195681462395,
+    "span": 61.30350124682612,
+    "zero_span": false,
+    "lo_text": "WAN 1 Gb/s",
+    "hi_text": "warm peer",
+    "no_run": false,
+    "points": [
+     {
+      "name": "scen_warm_peer_rdma",
+      "label": "warm peer",
+      "end_text": "warm peer",
+      "median": 50.43195681462395,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     },
+     {
+      "name": "scen_ssd_optimized",
+      "label": "SSD optimized",
+      "end_text": "SSD optimized",
+      "median": 50.09828197449984,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     },
+     {
+      "name": "scen_ssd_stock_safetensors",
+      "label": "SSD safetensors",
+      "end_text": "SSD safetensors",
+      "median": 46.15410241908917,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     },
+     {
+      "name": "scen_ssd_stock_pytorch",
+      "label": "SSD PyTorch",
+      "end_text": "SSD PyTorch",
+      "median": 43.83656083958759,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     },
+     {
+      "name": "scen_a5_10GBps",
+      "label": "10 GB/s",
+      "end_text": "10 GB/s",
+      "median": 47.47526115667252,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     },
+     {
+      "name": "scen_a5_2GBps",
+      "label": "2 GB/s",
+      "end_text": "2 GB/s",
+      "median": 43.14568416629858,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     },
+     {
+      "name": "scen_cold_wan_10gbps",
+      "label": "WAN 10 Gb/s",
+      "end_text": "WAN 10 Gb/s",
+      "median": 42.307205968466896,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     },
+     {
+      "name": "scen_cold_wan_1gbps",
+      "label": "WAN 1 Gb/s",
+      "end_text": "WAN 1 Gb/s",
+      "median": -10.871544432202173,
+      "weeks_hold": 0,
+      "n_weeks": 4,
+      "holds": false
+     }
+    ],
+    "default": {
+     "label": "10 and 2 GB/s",
+     "median": 45.7768175277256
+    }
+   },
+   "phi": {
+    "id": "phi",
+    "order": 5,
+    "panel": "a",
+    "label": "$\\varphi$",
+    "lo": 45.7768175277256,
+    "hi": 46.3761495086262,
+    "span": 0.599331980900601,
+    "zero_span": false,
+    "lo_text": "1",
+    "hi_text": "0.5",
+    "no_run": false,
+    "points": [
+     {
+      "name": "phi05",
+      "label": "0.5",
+      "end_text": "0.5",
+      "median": 46.3761495086262,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     }
+    ],
+    "default": {
+     "label": "1",
+     "median": 45.7768175277256
+    }
+   },
+   "kappa_L": {
+    "id": "kappa_L",
+    "order": 6,
+    "panel": "b",
+    "label": "$\\kappa$ of L",
+    "lo": 45.7768175277256,
+    "hi": 45.81119598566195,
+    "span": 0.034378457936355744,
+    "zero_span": false,
+    "lo_text": "$\\times$1",
+    "hi_text": "$\\times$0.5",
+    "no_run": false,
+    "points": [
+     {
+      "name": "kappaL05",
+      "label": "x0.5",
+      "end_text": "$\\times$0.5",
+      "median": 45.81119598566195,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     },
+     {
+      "name": "kappaL2",
+      "label": "x2",
+      "end_text": "$\\times$2",
+      "median": 45.793892087981206,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     }
+    ],
+    "default": {
+     "label": "$\\times$1",
+     "median": 45.7768175277256
+    }
+   },
+   "kappa_M": {
+    "id": "kappa_M",
+    "order": 7,
+    "panel": "b",
+    "label": "$\\kappa$ of M",
+    "lo": 45.7768175277256,
+    "hi": 45.83050325228585,
+    "span": 0.053685724560253334,
+    "zero_span": false,
+    "lo_text": "$\\times$1",
+    "hi_text": "$\\times$2",
+    "no_run": false,
+    "points": [
+     {
+      "name": "kappaM05",
+      "label": "x0.5",
+      "end_text": "$\\times$0.5",
+      "median": 45.78965695366168,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     },
+     {
+      "name": "kappaM2",
+      "label": "x2",
+      "end_text": "$\\times$2",
+      "median": 45.83050325228585,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     }
+    ],
+    "default": {
+     "label": "$\\times$1",
+     "median": 45.7768175277256
+    }
+   },
+   "catalog": {
+    "id": "catalog",
+    "order": 8,
+    "panel": "b",
+    "label": "LLM catalog",
+    "lo": 43.20698759239063,
+    "hi": 47.341368653937735,
+    "span": 4.134381061547103,
+    "zero_span": false,
+    "lo_text": "Llama",
+    "hi_text": "L 235B",
+    "no_run": false,
+    "points": [
+     {
+      "name": "a5",
+      "label": "a5 tiers",
+      "end_text": "Llama",
+      "median": 43.20698759239063,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     },
+     {
+      "name": "catM2",
+      "label": "M on 2 GPUs",
+      "end_text": "M on 2 GPUs",
+      "median": 45.480997948829135,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     },
+     {
+      "name": "catLg4",
+      "label": "L 235B",
+      "end_text": "L 235B",
+      "median": 47.341368653937735,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     }
+    ],
+    "default": {
+     "label": "MaaS",
+     "median": 45.7768175277256
+    }
+   },
+   "precision": {
+    "id": "precision",
+    "order": 9,
+    "panel": "b",
+    "label": "Weight precision",
+    "lo": 42.54735960580989,
+    "hi": 45.7768175277256,
+    "span": 3.22945792191571,
+    "zero_span": false,
+    "lo_text": "16 bit",
+    "hi_text": "8 bit",
+    "no_run": false,
+    "points": [
+     {
+      "name": "L16",
+      "label": "16 bit",
+      "end_text": "16 bit",
+      "median": 42.54735960580989,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     }
+    ],
+    "default": {
+     "label": "8 bit",
+     "median": 45.7768175277256
+    }
+   },
+   "gpt4o_mini": {
+    "id": "gpt4o_mini",
+    "order": 10,
+    "panel": "b",
+    "label": "gpt-4o-mini tier",
+    "lo": 45.584692686752106,
+    "hi": 45.7768175277256,
+    "span": 0.19212484097349147,
+    "zero_span": false,
+    "lo_text": "L",
+    "hi_text": "M",
+    "no_run": false,
+    "points": [
+     {
+      "name": "tiermap",
+      "label": "L",
+      "end_text": "L",
+      "median": 45.584692686752106,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     }
+    ],
+    "default": {
+     "label": "M",
+     "median": 45.7768175277256
+    }
+   },
+   "s_S": {
+    "id": "s_S",
+    "order": 11,
+    "panel": "b",
+    "label": "$s_S$",
+    "lo": 45.73629405956936,
+    "hi": 45.99419548073833,
+    "span": 0.25790142116896675,
+    "zero_span": false,
+    "lo_text": "0.5",
+    "hi_text": "0",
+    "no_run": false,
+    "points": [
+     {
+      "name": "sS0",
+      "label": "0",
+      "end_text": "0",
+      "median": 45.99419548073833,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     },
+     {
+      "name": "sS05",
+      "label": "0.5",
+      "end_text": "0.5",
+      "median": 45.73629405956936,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     }
+    ],
+    "default": {
+     "label": "0.25",
+     "median": 45.7768175277256
+    }
+   },
+   "xi": {
+    "id": "xi",
+    "order": 12,
+    "panel": "b",
+    "label": "Sources $\\xi$",
+    "lo": 45.7768175277256,
+    "hi": 51.35522612145956,
+    "span": 5.578408593733961,
+    "zero_span": false,
+    "lo_text": "regional",
+    "hi_text": "shared",
+    "no_run": false,
+    "points": [
+     {
+      "name": "xi1",
+      "label": "one series",
+      "end_text": "shared",
+      "median": 51.35522612145956,
+      "weeks_hold": 3,
+      "n_weeks": 4,
+      "holds": false
+     }
+    ],
+    "default": {
+     "label": "regional",
+     "median": 45.7768175277256
+    }
+   },
+   "wildchat": {
+    "id": "wildchat",
+    "order": 13,
+    "panel": "b",
+    "label": "WildChat window",
+    "lo": 45.7768175277256,
+    "hi": 45.914842206291155,
+    "span": 0.13802467856555722,
+    "zero_span": false,
+    "lo_text": "early",
+    "hi_text": "full",
+    "no_run": false,
+    "points": [
+     {
+      "name": "wcfull",
+      "label": "full",
+      "end_text": "full",
+      "median": 45.914842206291155,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     }
+    ],
+    "default": {
+     "label": "early",
+     "median": 45.7768175277256
+    }
+   },
+   "own_capacity": {
+    "id": "own_capacity",
+    "order": 14,
+    "panel": "b",
+    "label": "Own capacity $C^0$",
+    "lo": 43.565390782324165,
+    "hi": 48.7671566894316,
+    "span": 5.201765907107436,
+    "zero_span": false,
+    "lo_text": "P90",
+    "hi_text": "P50",
+    "no_run": false,
+    "points": [
+     {
+      "name": "c0p50",
+      "label": "P50",
+      "end_text": "P50",
+      "median": 48.7671566894316,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     },
+     {
+      "name": "c0p90",
+      "label": "P90",
+      "end_text": "P90",
+      "median": 43.565390782324165,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     }
+    ],
+    "default": {
+     "label": "P75",
+     "median": 45.7768175277256
+    }
+   },
+   "smoothing": {
+    "id": "smoothing",
+    "order": 15,
+    "panel": "b",
+    "label": "Smoothing (min)",
+    "lo": 38.44600104625182,
+    "hi": 51.92112212921394,
+    "span": 13.475121082962119,
+    "zero_span": false,
+    "lo_text": "5",
+    "hi_text": "60",
+    "no_run": false,
+    "points": [
+     {
+      "name": "smooth5",
+      "label": "5 min",
+      "end_text": "5",
+      "median": 38.44600104625182,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     },
+     {
+      "name": "smooth60",
+      "label": "60 min",
+      "end_text": "60",
+      "median": 51.92112212921394,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     }
+    ],
+    "default": {
+     "label": "15",
+     "median": 45.7768175277256
+    }
+   },
+   "lease_quantile": {
+    "id": "lease_quantile",
+    "order": 16,
+    "panel": "c",
+    "label": "Lease quantile",
+    "lo": 43.77636587864572,
+    "hi": 46.61181164298573,
+    "span": 2.835445764340008,
+    "zero_span": false,
+    "lo_text": "P50",
+    "hi_text": "P10",
+    "no_run": false,
+    "points": [
+     {
+      "name": "lease10",
+      "label": "P10",
+      "end_text": "P10",
+      "median": 46.61181164298573,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     },
+     {
+      "name": "lease50",
+      "label": "P50",
+      "end_text": "P50",
+      "median": 43.77636587864572,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     }
+    ],
+    "default": {
+     "label": "P25",
+     "median": 45.7768175277256
+    }
+   },
+   "layer_width": {
+    "id": "layer_width",
+    "order": 17,
+    "panel": "c",
+    "label": "Layer GPUs",
+    "lo": 45.7768175277256,
+    "hi": 47.99897369354534,
+    "span": 2.22215616581974,
+    "zero_span": false,
+    "lo_text": "8",
+    "hi_text": "16",
+    "no_run": false,
+    "points": [
+     {
+      "name": "layer16",
+      "label": "16 GPUs",
+      "end_text": "16",
+      "median": 47.99897369354534,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     }
+    ],
+    "default": {
+     "label": "8",
+     "median": 45.7768175277256
+    }
+   },
+   "n_layers": {
+    "id": "n_layers",
+    "order": 18,
+    "panel": "c",
+    "label": "Offered layers $V_\\ell$",
+    "lo": 42.155346282008026,
+    "hi": 47.74267986059312,
+    "span": 5.5873335785850955,
+    "zero_span": false,
+    "lo_text": "4",
+    "hi_text": "16",
+    "no_run": false,
+    "points": [
+     {
+      "name": "nlayers4",
+      "label": "4",
+      "end_text": "4",
+      "median": 42.155346282008026,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     },
+     {
+      "name": "nlayers16",
+      "label": "16",
+      "end_text": "16",
+      "median": 47.74267986059312,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     }
+    ],
+    "default": {
+     "label": "8",
+     "median": 45.7768175277256
+    }
+   },
+   "protected_term": {
+    "id": "protected_term",
+    "order": 19,
+    "panel": "c",
+    "label": "Protected term",
+    "lo": 45.7768175277256,
+    "hi": 45.7768175277256,
+    "span": 0.0,
+    "zero_span": true,
+    "lo_text": null,
+    "hi_text": "no change",
+    "no_run": false,
+    "points": [
+     {
+      "name": "prot1h",
+      "label": "1 h",
+      "end_text": "1 h",
+      "median": 45.7768175277256,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     },
+     {
+      "name": "prot1d",
+      "label": "1 day",
+      "end_text": "1 day",
+      "median": 45.7768175277256,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     },
+     {
+      "name": "prothorizon",
+      "label": "horizon",
+      "end_text": "horizon",
+      "median": 45.7768175277256,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     }
+    ],
+    "default": {
+     "label": "5 min",
+     "median": 45.7768175277256
+    }
+   },
+   "buffer_quantile": {
+    "id": "buffer_quantile",
+    "order": 20,
+    "panel": "c",
+    "label": "Buffer quantile",
+    "lo": 45.7768175277256,
+    "hi": 46.08491286582577,
+    "span": 0.3080953381001734,
+    "zero_span": false,
+    "lo_text": "0.99",
+    "hi_text": "0.999",
+    "no_run": false,
+    "points": [
+     {
+      "name": "buf999",
+      "label": "0.999",
+      "end_text": "0.999",
+      "median": 46.08491286582577,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     }
+    ],
+    "default": {
+     "label": "0.99",
+     "median": 45.7768175277256
+    }
+   },
+   "tightness": {
+    "id": "tightness",
+    "order": 21,
+    "panel": "b",
+    "label": "Market tightness",
+    "lo": 39.67264544909975,
+    "hi": 45.7768175277256,
+    "span": 6.104172078625851,
+    "zero_span": false,
+    "lo_text": "2",
+    "hi_text": "0.5",
+    "no_run": false,
+    "points": [
+     {
+      "name": "tight025",
+      "label": "0.25",
+      "end_text": "0.25",
+      "median": 43.62337140556724,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     },
+     {
+      "name": "tight1",
+      "label": "1",
+      "end_text": "1",
+      "median": 44.89399417967168,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     },
+     {
+      "name": "tight2",
+      "label": "2",
+      "end_text": "2",
+      "median": 39.67264544909975,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     }
+    ],
+    "default": {
+     "label": "0.5",
+     "median": 45.7768175277256
+    }
+   },
+   "delta1": {
+    "id": "delta1",
+    "order": 22,
+    "panel": "a",
+    "label": "$\\delta_1/q$",
+    "lo": 43.50011795234291,
+    "hi": 47.08647137953144,
+    "span": 3.586353427188527,
+    "zero_span": false,
+    "lo_text": "0.2",
+    "hi_text": "0",
+    "no_run": false,
+    "points": [
+     {
+      "name": "delta0",
+      "label": "0",
+      "end_text": "0",
+      "median": 47.08647137953144,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     },
+     {
+      "name": "delta02",
+      "label": "0.2",
+      "end_text": "0.2",
+      "median": 43.50011795234291,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     }
+    ],
+    "default": {
+     "label": "0.05",
+     "median": 45.7768175277256
+    }
+   },
+   "slo_class": {
+    "id": "slo_class",
+    "order": 23,
+    "panel": "c",
+    "label": "SLO classes",
+    "lo": 43.13089999462784,
+    "hi": 45.7768175277256,
+    "span": 2.6459175330977587,
+    "zero_span": false,
+    "lo_text": "strict",
+    "hi_text": "relaxed",
+    "no_run": false,
+    "points": [
+     {
+      "name": "strict",
+      "label": "all strict",
+      "end_text": "strict",
+      "median": 43.13089999462784,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     },
+     {
+      "name": "slotier",
+      "label": "S strict",
+      "end_text": "S strict",
+      "median": 45.75210079147171,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     }
+    ],
+    "default": {
+     "label": "relaxed",
+     "median": 45.7768175277256
+    }
+   },
+   "transfer_fee": {
+    "id": "transfer_fee",
+    "order": 24,
+    "panel": "a",
+    "label": "Transfer fee",
+    "lo": -8.392567667263052,
+    "hi": 45.7768175277256,
+    "span": 54.16938519498865,
+    "zero_span": false,
+    "lo_text": "$\\rho$ = 16",
+    "hi_text": "no fee",
+    "no_run": false,
+    "points": [
+     {
+      "name": "fee4",
+      "label": "rho = 4",
+      "end_text": "$\\rho$ = 4",
+      "median": 41.184966279903506,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     },
+     {
+      "name": "fee8",
+      "label": "rho = 8",
+      "end_text": "$\\rho$ = 8",
+      "median": 16.7652921389175,
+      "weeks_hold": 3,
+      "n_weeks": 4,
+      "holds": false
+     },
+     {
+      "name": "fee16",
+      "label": "rho = 16",
+      "end_text": "$\\rho$ = 16",
+      "median": -8.392567667263052,
+      "weeks_hold": 0,
+      "n_weeks": 4,
+      "holds": false
+     }
+    ],
+    "default": {
+     "label": "no fee",
+     "median": 45.7768175277256
+    }
+   },
+   "slow_slot": {
+    "id": "slow_slot",
+    "order": 25,
+    "panel": "a",
+    "label": "Slow-loop slot",
+    "lo": 41.22498579798819,
+    "hi": 45.7768175277256,
+    "span": 4.551831729737408,
+    "zero_span": false,
+    "lo_text": "1 min",
+    "hi_text": "5 min",
+    "no_run": false,
+    "points": [
+     {
+      "name": "slow1",
+      "label": "1 min",
+      "end_text": "1 min",
+      "median": 41.22498579798819,
+      "weeks_hold": 2,
+      "n_weeks": 4,
+      "holds": false
+     }
+    ],
+    "default": {
+     "label": "5 min",
+     "median": 45.7768175277256
+    }
+   },
+   "q28_rf": {
+    "id": "q28_rf",
+    "order": 26,
+    "panel": "c",
+    "label": "Refusals (L-rf)",
+    "lo": 45.282889747159466,
+    "hi": 45.7768175277256,
+    "span": 0.49392778056613196,
+    "zero_span": false,
+    "lo_text": "on",
+    "hi_text": "off",
+    "no_run": false,
+    "points": [
+     {
+      "name": "q28_rf",
+      "label": "L-rf",
+      "end_text": "on",
+      "median": 45.282889747159466,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     }
+    ],
+    "default": {
+     "label": "off",
+     "median": 45.7768175277256
+    }
+   },
+   "q28_vr": {
+    "id": "q28_vr",
+    "order": 27,
+    "panel": "c",
+    "label": "Violations (L-vr)",
+    "lo": 45.7768175277256,
+    "hi": 45.7768175277256,
+    "span": 0.0,
+    "zero_span": true,
+    "lo_text": null,
+    "hi_text": "no change",
+    "no_run": false,
+    "points": [
+     {
+      "name": "q28_vr",
+      "label": "L-vr",
+      "end_text": "on",
+      "median": 45.7768175277256,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true
+     }
+    ],
+    "default": {
+     "label": "off",
+     "median": 45.7768175277256
+    }
+   }
+  },
+  "panels": {
+   "a": [
+    "alpha",
+    "load_scenario",
+    "transfer_fee",
+    "alpha_p",
+    "mu_split",
+    "slow_slot",
+    "delta1",
+    "mu",
+    "phi"
+   ],
+   "b": [
+    "smoothing",
+    "tightness",
+    "xi",
+    "own_capacity",
+    "catalog",
+    "precision",
+    "s_S",
+    "gpt4o_mini",
+    "wildchat",
+    "kappa_M",
+    "kappa_L"
+   ],
+   "c": [
+    "n_layers",
+    "lease_quantile",
+    "slo_class",
+    "layer_width",
+    "q28_rf",
+    "buffer_quantile",
+    "protected_term",
+    "q28_vr"
+   ]
+  },
+  "default_saving_pct": 45.7768175277256,
+  "default_holds": {
+   "weeks_hold": 4,
+   "n_weeks": 4
+  },
+  "weeks": [
+   "301",
+   "302",
+   "303",
+   "304"
+  ],
+  "labels": {
+   "x": "Saving over all-fallback (%)",
+   "titles": {
+    "a": "Prices, costs, timing",
+    "b": "LLMs and demand",
+    "c": "Lenders, contracts, stress"
+   },
+   "holds": "Cheaper than both in every week",
+   "fails": "Not in every week",
+   "no_change": "no change",
+   "no_run": "no run",
+   "default_key": "Default point, {v:.1f}%",
+   "values": {
+    "weeks": "301--304",
+    "n_weeks": 4,
+    "default_saving_pct": 45.7768175277256,
+    "n_points": 59,
+    "n_hold": 50,
+    "n_open": 9,
+    "n_rows": 28
+   },
+   "caption": "Sensitivity of Sublet on weeks 301--304, one assumption at a time: the median saving over the all-fallback cost (overflow accounting, trace lender; each setting against its own all-fallback cost). A bar spans the medians of the row's settings (markers) and of the default (grey line, 45.8\\%), labeled with the settings at its ends; rows sorted by span; one $x$ scale. Filled: Sublet costs less than both Greedy, back-off and RetroRenting-style in every week (50 of 59). L-rf refuses purchases on unavailable layers; L-vr turns buffer violations into reclaims without notice."
+  },
+  "meta": {
+   "reduced": false,
+   "inputs_sha256": {
+    "code/sim/out/figs/sf_s1_v2.json": "9a6a65663061c22c36a30907e4b48dd4916bb0be4389a6bee08e771e1b73668c"
+   },
+   "base": {
+    "figure": "sf_s1_v2",
+    "sources": [
+     "code/sim/out/s1v2/analysis.json",
+     "code/sim/out/s1v2/sweep/summary.json",
+     "code/sim/out/s1v2/w0/summary.json"
+    ],
+    "git_revision": {
+     "analysis": "44d1b4e42b5be44503039b1b5d6bfba8e32930ff",
+     "sweep": "44d1b4e42b5be44503039b1b5d6bfba8e32930ff",
+     "w0": "44d1b4e42b5be44503039b1b5d6bfba8e32930ff"
+    },
+    "inputs_sha256": {
+     "code/sim/out/s1v2/sweep/summary.json": "35fc58834bedacc4d3173bc8d203761ebe467e7728a64140228277c02b374f83",
+     "code/sim/out/s1v2/w0/summary.json": "bcf20813a9d8d4f14f4b72d99bfeefe4dc7a20d78c75a7b9446f7f00326fc5c8",
+     "code/sim/out/s1v2/analysis.json": "aab0e6b52db3fe61e387cbb1838480155bd852ce5d342f939e61a04a3b3143bf"
+    }
+   }
+  },
+  "layout": {
+   "reserves_in": [
+    0.657778,
+    0.913216,
+    0.915975
+   ],
+   "title_min_pt": {
+    "a": 38.17,
+    "b": 23.9185,
+    "c": 48.7398
+   },
+   "widths_pt": [
+    189.916696,
+    72.044506,
+    68.729303
+   ],
+   "scale_pt_per_pp": 1.5908669355080376,
+   "windows": {
+    "a": [
+     -40.59747495755948,
+     78.78189749719061
+    ],
+    "b": [
+     24.876263711524913,
+     70.16258161561669
+    ],
+    "c": [
+     28.396795289312234,
+     71.59921604710978
+    ]
+   },
+   "tick_step": {
+    "a": 20.0,
+    "b": 20.0,
+    "c": 20.0
+   },
+   "ticks": {
+    "a": [
+     -20.0,
+     0.0,
+     20.0,
+     40.0,
+     60.0
+    ],
+    "b": [
+     40.0,
+     60.0
+    ],
+    "c": [
+     40.0,
+     60.0
+    ]
+   },
+   "end_labels": {
+    "alpha": true,
+    "load_scenario": true,
+    "transfer_fee": true,
+    "alpha_p": true,
+    "mu_split": true,
+    "slow_slot": true,
+    "delta1": true,
+    "mu": true,
+    "phi": true,
+    "smoothing": true,
+    "tightness": true,
+    "xi": true,
+    "own_capacity": true,
+    "catalog": true,
+    "precision": true,
+    "s_S": true,
+    "gpt4o_mini": true,
+    "wildchat": true,
+    "kappa_M": true,
+    "kappa_L": true,
+    "n_layers": true,
+    "lease_quantile": true,
+    "slo_class": true,
+    "layer_width": true,
+    "q28_rf": true,
+    "buffer_quantile": true,
+    "protected_term": true,
+    "q28_vr": true
+   },
+   "side": {
+    "alpha": "both",
+    "load_scenario": "both",
+    "transfer_fee": "both",
+    "alpha_p": "both",
+    "mu_split": "both",
+    "slow_slot": "both",
+    "delta1": "both",
+    "mu": "both",
+    "phi": "both",
+    "smoothing": "both",
+    "tightness": "both",
+    "xi": "both",
+    "own_capacity": "both",
+    "catalog": "both",
+    "precision": "both",
+    "s_S": "both",
+    "gpt4o_mini": "both",
+    "wildchat": "both",
+    "kappa_M": "both",
+    "kappa_L": "both",
+    "n_layers": "both",
+    "lease_quantile": "both",
+    "slo_class": "both",
+    "layer_width": "both",
+    "q28_rf": "both",
+    "buffer_quantile": "both",
+    "protected_term": "right",
+    "q28_vr": "right"
+   },
+   "moved": [],
+   "all_fit": true,
+   "data_share": 0.4694,
+   "slots": {
+    "a": 9,
+    "b": 11,
+    "c": 11
+   },
+   "pitch_pt": {
+    "a": 12.8,
+    "b": 10.4727,
+    "c": 10.4727
+   },
+   "bar_pt": 6.2836,
+   "bar_h": {
+    "a": 0.49090909090909085,
+    "b": 0.6,
+    "c": 0.6
+   },
+   "legend": {
+    "mode": "panel",
+    "panel": "c",
+    "free_rows": 3,
+    "width_in": 1.6583,
+    "height_in": 0.3583,
+    "room_pt": 29.5127
+   },
+   "rule": "sf_s1_v2's C62 rule across; rows: (a) spread over the panel's height, (b) and (c) at (b)'s pitch, bars 0.6 of the smallest pitch in every panel; the legend in (c)'s free rows, 2 pt clear"
+  }
+ }
+}

@@ -1,0 +1,8 @@
+# The quick suite on this repository, from code/sim, in four shards of test files, each under a 3 GB memory cap:
+# python -m pytest -q -rfE -p no:cacheprovider -m "not needs_raw and not needs_ms2_checks and not needs_ms3_out and not needs_ms4_out and not needs_ms5_out and not needs_ms5b_out" <files>
+# The tests listed in tests/public_release_skips.json are skipped (they read files this repository does not include).
+
+## [quick] 4 shards
+shards: 204 passed, 4 skipped, 18 deselected; 923 passed, 15 skipped, 50 deselected; 596 passed, 42 skipped, 3 deselected; 481 passed, 10 skipped, 36 deselected
+2204 passed, 71 skipped, 107 deselected
+exit 0

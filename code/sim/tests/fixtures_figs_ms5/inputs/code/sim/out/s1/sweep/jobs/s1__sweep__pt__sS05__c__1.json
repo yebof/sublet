@@ -1,0 +1,66 @@
+{
+ "job": "s1:sweep:pt=sS05:c=1",
+ "exp": "s1",
+ "kind": "pool",
+ "params": {
+  "part": "sweep",
+  "kind": "sweep",
+  "point": "sS05",
+  "row": "s_S",
+  "c": 1,
+  "tag": "Sublet",
+  "mode": "L-tr",
+  "policy_seeds": [
+   0
+  ],
+  "horizon_min": 120,
+  "limit_s": 1800
+ },
+ "status": "ok",
+ "started": "2026-11-27T06:35:13",
+ "pid": 3057671,
+ "argv": [
+  "/work/sublet/code/sim/sublet/experiments/s1.py",
+  "--job",
+  "s1:sweep:pt=sS05:c=1",
+  "--out",
+  "/work/fix/refresh_s1/s1/out/s1/sweep"
+ ],
+ "slots": [
+  "slot0"
+ ],
+ "milp_limit_s": null,
+ "git_revision": "b79ebf4f4dfbfbfceb2a1516bdadef1a887fb66e",
+ "versions": {
+  "python": "3.12.3",
+  "numpy": "2.4.4",
+  "scipy": "1.17.1",
+  "sublet": "0.1.0"
+ },
+ "runs": 1,
+ "errors": [],
+ "n_errors": 0,
+ "outputs": [
+  "runs/s1__sweep__pt__sS05__c__1.json"
+ ],
+ "result": {
+  "instance_hash": "4fcf4397f39bdf21bba53b5486c0b9202c500f15de0edd949d3ce15a39545a00",
+  "bl0a_usd": 1520.9186149572267,
+  "totals": [
+   1590.7586391776042
+  ],
+  "saving_pct": [
+   -4.591963273612865
+  ],
+  "t_a": [
+   12
+  ],
+  "wall_s_runs": [
+   11.008529898710549
+  ]
+ },
+ "wall_s": 12.771753632463515,
+ "peak_rss_kb": 145972,
+ "peak_rss_mb": 142.55078125,
+ "finished": "2026-11-27T06:35:25"
+}

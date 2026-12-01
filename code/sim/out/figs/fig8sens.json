@@ -1,0 +1,669 @@
+{
+ "figure": "fig8sens",
+ "size_in": [
+  3.4869,
+  1.95
+ ],
+ "sources": [
+  "code/sim/out/figs/sf_s1_v2.json",
+  "code/sim/out/s1v2/analysis.json"
+ ],
+ "data": {
+  "rows": [
+   {
+    "id": "alpha",
+    "label": "Lease price $\\alpha$",
+    "label_supp": "$\\alpha$",
+    "default_text": "0.399",
+    "default_text_supp": "0.399",
+    "lo": 0.29742316029542915,
+    "hi": 67.38559552162013,
+    "span": 67.08817236132471,
+    "lo_text": "0.6",
+    "hi_text": "0.2",
+    "lo_text_supp": "0.6",
+    "hi_text_supp": "0.2",
+    "lo_point": "alpha06",
+    "hi_point": "alpha02",
+    "points": [
+     {
+      "name": "alpha02",
+      "setting": "0.2",
+      "median": 67.38559552162013,
+      "weeks_hold": 3,
+      "n_weeks": 4,
+      "holds": false,
+      "state": "some"
+     },
+     {
+      "name": "alpha03",
+      "setting": "0.3",
+      "median": 57.31363040067461,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true,
+      "state": "every"
+     },
+     {
+      "name": "alpha05",
+      "setting": "0.5",
+      "median": 34.248826615840315,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true,
+      "state": "every"
+     },
+     {
+      "name": "alpha06",
+      "setting": "0.6",
+      "median": 0.29742316029542915,
+      "weeks_hold": 0,
+      "n_weeks": 4,
+      "holds": false,
+      "state": "none"
+     }
+    ]
+   },
+   {
+    "id": "load_scenario",
+    "label": "Load rate",
+    "label_supp": "Load scenario",
+    "default_text": "10 and 2 GB/s",
+    "default_text_supp": "10 and 2 GB/s",
+    "lo": -10.871544432202173,
+    "hi": 50.43195681462395,
+    "span": 61.30350124682612,
+    "lo_text": "WAN 1 Gb/s",
+    "hi_text": "warm peer",
+    "lo_text_supp": "WAN 1 Gb/s",
+    "hi_text_supp": "warm peer",
+    "lo_point": "scen_cold_wan_1gbps",
+    "hi_point": "scen_warm_peer_rdma",
+    "points": [
+     {
+      "name": "scen_warm_peer_rdma",
+      "setting": "warm peer",
+      "median": 50.43195681462395,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true,
+      "state": "every"
+     },
+     {
+      "name": "scen_ssd_optimized",
+      "setting": "SSD optimized",
+      "median": 50.09828197449984,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true,
+      "state": "every"
+     },
+     {
+      "name": "scen_ssd_stock_safetensors",
+      "setting": "SSD safetensors",
+      "median": 46.15410241908917,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true,
+      "state": "every"
+     },
+     {
+      "name": "scen_ssd_stock_pytorch",
+      "setting": "SSD PyTorch",
+      "median": 43.83656083958759,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true,
+      "state": "every"
+     },
+     {
+      "name": "scen_a5_10GBps",
+      "setting": "10 GB/s",
+      "median": 47.47526115667252,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true,
+      "state": "every"
+     },
+     {
+      "name": "scen_a5_2GBps",
+      "setting": "2 GB/s",
+      "median": 43.14568416629858,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true,
+      "state": "every"
+     },
+     {
+      "name": "scen_cold_wan_10gbps",
+      "setting": "WAN 10 Gb/s",
+      "median": 42.307205968466896,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true,
+      "state": "every"
+     },
+     {
+      "name": "scen_cold_wan_1gbps",
+      "setting": "WAN 1 Gb/s",
+      "median": -10.871544432202173,
+      "weeks_hold": 0,
+      "n_weeks": 4,
+      "holds": false,
+      "state": "none"
+     }
+    ]
+   },
+   {
+    "id": "transfer_fee",
+    "label": "Transfer fee",
+    "label_supp": "Transfer fee",
+    "default_text": "no fee",
+    "default_text_supp": "no fee",
+    "lo": -8.392567667263052,
+    "hi": 45.7768175277256,
+    "span": 54.16938519498865,
+    "lo_text": "$\\rho$ = 16",
+    "hi_text": null,
+    "lo_text_supp": "$\\rho$ = 16",
+    "hi_text_supp": "no fee",
+    "lo_point": "fee16",
+    "hi_point": "default",
+    "points": [
+     {
+      "name": "fee4",
+      "setting": "$\\rho$ = 4",
+      "median": 41.184966279903506,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true,
+      "state": "every"
+     },
+     {
+      "name": "fee8",
+      "setting": "$\\rho$ = 8",
+      "median": 16.7652921389175,
+      "weeks_hold": 3,
+      "n_weeks": 4,
+      "holds": false,
+      "state": "some"
+     },
+     {
+      "name": "fee16",
+      "setting": "$\\rho$ = 16",
+      "median": -8.392567667263052,
+      "weeks_hold": 0,
+      "n_weeks": 4,
+      "holds": false,
+      "state": "none"
+     }
+    ]
+   },
+   {
+    "id": "alpha_p",
+    "label": "Protected price $\\alpha_p$",
+    "label_supp": "$\\alpha_p$",
+    "default_text": "0.835",
+    "default_text_supp": "0.835",
+    "lo": 23.48137011780721,
+    "hi": 45.866889489561075,
+    "span": 22.385519371753865,
+    "lo_text": "0.6",
+    "hi_text": "1.0",
+    "lo_text_supp": "0.6",
+    "hi_text_supp": "1.0",
+    "lo_point": "alphap06",
+    "hi_point": "alphap10",
+    "points": [
+     {
+      "name": "alphap06",
+      "setting": "0.6",
+      "median": 23.48137011780721,
+      "weeks_hold": 0,
+      "n_weeks": 4,
+      "holds": false,
+      "state": "none"
+     },
+     {
+      "name": "alphap10",
+      "setting": "1.0",
+      "median": 45.866889489561075,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true,
+      "state": "every"
+     }
+    ]
+   },
+   {
+    "id": "smoothing",
+    "label": "Smoothing",
+    "label_supp": "Smoothing (min)",
+    "default_text": "15 min",
+    "default_text_supp": "15",
+    "lo": 38.44600104625182,
+    "hi": 51.92112212921394,
+    "span": 13.475121082962119,
+    "lo_text": "5 min",
+    "hi_text": "60 min",
+    "lo_text_supp": "5",
+    "hi_text_supp": "60",
+    "lo_point": "smooth5",
+    "hi_point": "smooth60",
+    "points": [
+     {
+      "name": "smooth5",
+      "setting": "5 min",
+      "median": 38.44600104625182,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true,
+      "state": "every"
+     },
+     {
+      "name": "smooth60",
+      "setting": "60 min",
+      "median": 51.92112212921394,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true,
+      "state": "every"
+     }
+    ]
+   },
+   {
+    "id": "mu_split",
+    "label": "Split of $\\mu$",
+    "label_supp": "Split of $\\mu$",
+    "default_text": "0",
+    "default_text_supp": "0",
+    "lo": 35.85975462025873,
+    "hi": 45.7768175277256,
+    "span": 9.917062907466871,
+    "lo_text": "1",
+    "hi_text": null,
+    "lo_text_supp": "1",
+    "hi_text_supp": "0",
+    "lo_point": "kv10",
+    "hi_point": "default",
+    "points": [
+     {
+      "name": "kv05",
+      "setting": "0.5",
+      "median": 41.054951803225876,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true,
+      "state": "every"
+     },
+     {
+      "name": "kv10",
+      "setting": "1",
+      "median": 35.85975462025873,
+      "weeks_hold": 3,
+      "n_weeks": 4,
+      "holds": false,
+      "state": "some"
+     }
+    ]
+   },
+   {
+    "id": "tightness",
+    "label": "Market tightness",
+    "label_supp": "Market tightness",
+    "default_text": "0.5",
+    "default_text_supp": "0.5",
+    "lo": 39.67264544909975,
+    "hi": 45.7768175277256,
+    "span": 6.104172078625851,
+    "lo_text": "2",
+    "hi_text": null,
+    "lo_text_supp": "2",
+    "hi_text_supp": "0.5",
+    "lo_point": "tight2",
+    "hi_point": "default",
+    "points": [
+     {
+      "name": "tight025",
+      "setting": "0.25",
+      "median": 43.62337140556724,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true,
+      "state": "every"
+     },
+     {
+      "name": "tight1",
+      "setting": "1",
+      "median": 44.89399417967168,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true,
+      "state": "every"
+     },
+     {
+      "name": "tight2",
+      "setting": "2",
+      "median": 39.67264544909975,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true,
+      "state": "every"
+     }
+    ]
+   },
+   {
+    "id": "n_layers",
+    "label": "Offered layers $V_\\ell$",
+    "label_supp": "Offered layers $V_\\ell$",
+    "default_text": "8",
+    "default_text_supp": "8",
+    "lo": 42.155346282008026,
+    "hi": 47.74267986059312,
+    "span": 5.5873335785850955,
+    "lo_text": "4",
+    "hi_text": "16",
+    "lo_text_supp": "4",
+    "hi_text_supp": "16",
+    "lo_point": "nlayers4",
+    "hi_point": "nlayers16",
+    "points": [
+     {
+      "name": "nlayers4",
+      "setting": "4",
+      "median": 42.155346282008026,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true,
+      "state": "every"
+     },
+     {
+      "name": "nlayers16",
+      "setting": "16",
+      "median": 47.74267986059312,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true,
+      "state": "every"
+     }
+    ]
+   },
+   {
+    "id": "xi",
+    "label": "Sources $\\xi$",
+    "label_supp": "Sources $\\xi$",
+    "default_text": "regional",
+    "default_text_supp": "regional",
+    "lo": 45.7768175277256,
+    "hi": 51.35522612145956,
+    "span": 5.578408593733961,
+    "lo_text": null,
+    "hi_text": "shared",
+    "lo_text_supp": "regional",
+    "hi_text_supp": "shared",
+    "lo_point": "default",
+    "hi_point": "xi1",
+    "points": [
+     {
+      "name": "xi1",
+      "setting": "shared",
+      "median": 51.35522612145956,
+      "weeks_hold": 3,
+      "n_weeks": 4,
+      "holds": false,
+      "state": "some"
+     }
+    ]
+   },
+   {
+    "id": "own_capacity",
+    "label": "Own capacity $C^0$",
+    "label_supp": "Own capacity $C^0$",
+    "default_text": "P75",
+    "default_text_supp": "P75",
+    "lo": 43.565390782324165,
+    "hi": 48.7671566894316,
+    "span": 5.201765907107436,
+    "lo_text": "P90",
+    "hi_text": "P50",
+    "lo_text_supp": "P90",
+    "hi_text_supp": "P50",
+    "lo_point": "c0p90",
+    "hi_point": "c0p50",
+    "points": [
+     {
+      "name": "c0p50",
+      "setting": "P50",
+      "median": 48.7671566894316,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true,
+      "state": "every"
+     },
+     {
+      "name": "c0p90",
+      "setting": "P90",
+      "median": 43.565390782324165,
+      "weeks_hold": 4,
+      "n_weeks": 4,
+      "holds": true,
+      "state": "every"
+     }
+    ]
+   }
+  ],
+  "default_saving_pct": 45.7768175277256,
+  "weeks": [
+   "301",
+   "302",
+   "303",
+   "304"
+  ],
+  "meta": {
+   "reduced": false,
+   "git_revision": "44d1b4e42b5be44503039b1b5d6bfba8e32930ff",
+   "analysis": {
+    "exp": "s1v2",
+    "git_revision": "44d1b4e42b5be44503039b1b5d6bfba8e32930ff",
+    "analysis_sha256": "6d9772304fe30b20d0d500c2c56b867ccecc97dc99e672c63bdfcd66912e4a2d",
+    "registration": {
+     "path": "design/ms7/registration.md",
+     "registered_sha256": "6d9772304fe30b20d0d500c2c56b867ccecc97dc99e672c63bdfcd66912e4a2d",
+     "matches": true
+    },
+    "registered_full_inputs": true,
+    "reduced": false,
+    "inputs": [
+     {
+      "file": "out/s1v2/sweep/summary.json",
+      "sha256": "35fc58834bedacc4d3173bc8d203761ebe467e7728a64140228277c02b374f83",
+      "git_revision": "44d1b4e42b5be44503039b1b5d6bfba8e32930ff",
+      "reduced": false,
+      "gate_ok": true,
+      "gate_enforced": true
+     },
+     {
+      "file": "out/s1v2/w0/summary.json",
+      "sha256": "bcf20813a9d8d4f14f4b72d99bfeefe4dc7a20d78c75a7b9446f7f00326fc5c8",
+      "git_revision": "44d1b4e42b5be44503039b1b5d6bfba8e32930ff",
+      "reduced": false,
+      "gate_ok": true,
+      "gate_enforced": true
+     }
+    ]
+   },
+   "inputs_sha256": {
+    "code/sim/out/figs/sf_s1_v2.json": "9a6a65663061c22c36a30907e4b48dd4916bb0be4389a6bee08e771e1b73668c",
+    "code/sim/out/s1v2/analysis.json": "aab0e6b52db3fe61e387cbb1838480155bd852ce5d342f939e61a04a3b3143bf"
+   },
+   "rows_in_analysis": 28
+  },
+  "labels": {
+   "x": "Median saving over all-fallback (%)",
+   "every": "every week",
+   "some": "some weeks",
+   "none": "no week",
+   "key_title": [
+    "Cheaper than",
+    "both in:"
+   ],
+   "default": "Default {v:.1f}%",
+   "fallback": "All-fallback",
+   "values": {
+    "n_rows": 10,
+    "n_rows_all": 28,
+    "n_weeks": 4,
+    "weeks": "301--304",
+    "default_saving_pct": 45.7768175277256,
+    "n_points": 29,
+    "n_hold": 21,
+    "n_some": 4,
+    "some": [
+     {
+      "row": "alpha",
+      "point": "alpha02",
+      "setting": "0.2",
+      "median_saving_pct": 67.38559552162013,
+      "weeks_hold": 3,
+      "n_weeks": 4
+     },
+     {
+      "row": "transfer_fee",
+      "point": "fee8",
+      "setting": "$\\rho$ = 8",
+      "median_saving_pct": 16.7652921389175,
+      "weeks_hold": 3,
+      "n_weeks": 4
+     },
+     {
+      "row": "mu_split",
+      "point": "kv10",
+      "setting": "1",
+      "median_saving_pct": 35.85975462025873,
+      "weeks_hold": 3,
+      "n_weeks": 4
+     },
+     {
+      "row": "xi",
+      "point": "xi1",
+      "setting": "shared",
+      "median_saving_pct": 51.35522612145956,
+      "weeks_hold": 3,
+      "n_weeks": 4
+     }
+    ],
+    "n_none": 4,
+    "none": [
+     {
+      "row": "alpha",
+      "point": "alpha06",
+      "setting": "0.6",
+      "median_saving_pct": 0.29742316029542915,
+      "weeks_hold": 0,
+      "n_weeks": 4
+     },
+     {
+      "row": "load_scenario",
+      "point": "scen_cold_wan_1gbps",
+      "setting": "WAN 1 Gb/s",
+      "median_saving_pct": -10.871544432202173,
+      "weeks_hold": 0,
+      "n_weeks": 4
+     },
+     {
+      "row": "transfer_fee",
+      "point": "fee16",
+      "setting": "$\\rho$ = 16",
+      "median_saving_pct": -8.392567667263052,
+      "weeks_hold": 0,
+      "n_weeks": 4
+     },
+     {
+      "row": "alpha_p",
+      "point": "alphap06",
+      "setting": "0.6",
+      "median_saving_pct": 23.48137011780721,
+      "weeks_hold": 0,
+      "n_weeks": 4
+     }
+    ],
+    "lose_every_week": [
+     "alpha06",
+     "scen_cold_wan_1gbps",
+     "fee16",
+     "alphap06"
+    ],
+    "spans": {
+     "alpha": 67.08817236132471,
+     "load_scenario": 61.30350124682612,
+     "transfer_fee": 54.16938519498865,
+     "alpha_p": 22.385519371753865,
+     "smoothing": 13.475121082962119,
+     "mu_split": 9.917062907466871,
+     "tightness": 6.104172078625851,
+     "n_layers": 5.5873335785850955,
+     "xi": 5.578408593733961,
+     "own_capacity": 5.201765907107436
+    },
+    "defaults": {
+     "alpha": "0.399",
+     "load_scenario": "10 and 2 GB/s",
+     "transfer_fee": "no fee",
+     "alpha_p": "0.835",
+     "smoothing": "15 min",
+     "mu_split": "0",
+     "tightness": "0.5",
+     "n_layers": "8",
+     "xi": "regional",
+     "own_capacity": "P75"
+    },
+    "min_span_drawn": 5.201765907107436,
+    "max_span_left_out": 4.551831729737408,
+    "saving_lo": -10.871544432202173,
+    "saving_hi": 67.38559552162013
+   },
+   "caption": "Sublet's median saving over all-fallback on 4 confirmation weeks as one assumption varies, for the ten of widest range. Bars: the range over the settings; circles: the settings (small: interior ones), filled, half-filled or open when Sublet costs less than both greedy renting with back-off and RetroRenting-style in every, some or no week; grey tick and dashed line: the default, its setting in parentheses."
+  },
+  "layout": {
+   "reserve_in": 1.219444,
+   "top_in": 0.115,
+   "scale_pt_per_pp": 1.7737490865688799,
+   "window": [
+    -13.12665482537371,
+    76.47932818208436
+   ],
+   "ticks": [
+    -10.0,
+    0.0,
+    10.0,
+    20.0,
+    30.0,
+    40.0,
+    50.0,
+    60.0,
+    70.0
+   ],
+   "ylim": [
+    9.5,
+    -0.5
+   ],
+   "inside": [
+    "load_scenario",
+    "transfer_fee"
+   ],
+   "key": {
+    "x_pt": 3.0,
+    "y_title": [
+     4.7,
+     5.5
+    ],
+    "y_entries": [
+     6.5,
+     7.5,
+     8.5
+    ]
+   },
+   "rule": "one panel; the x window the narrowest that holds every end label 4.5 pt outside its bar and 2 pt inside the axes, every marker 4 pt inside and the reference labels, at the largest scale that fits the axes' width; a low end label that outside its bar would need the window to start left of -15 % sits inside the bar, 4.5 pt right of its marker; no label at an end at the default (the row label gives the default); the key 3 pt right of the zero line, its lines between the bottom rows' centers (as specified -15 to 70 %, which the end labels do not fit on the right)"
+  }
+ }
+}

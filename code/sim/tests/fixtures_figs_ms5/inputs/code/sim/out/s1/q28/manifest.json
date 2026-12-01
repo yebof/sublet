@@ -1,0 +1,457 @@
+{
+ "meta": {
+  "exp": "s1",
+  "git_revision": "b79ebf4f4dfbfbfceb2a1516bdadef1a887fb66e",
+  "versions": {
+   "python": "3.12.3",
+   "numpy": "2.4.4",
+   "scipy": "1.17.1",
+   "sublet": "0.1.0"
+  },
+  "written": "2026-11-27T06:47:45",
+  "script": "code/sim/sublet/experiments/s1.py",
+  "script_sha256": "c4d8cf31330473810d764657cecbc76ccd503187bb61610116913b88e7f5ac65"
+ },
+ "jobs": [
+  {
+   "id": "s1:q28:var=rf:pol=A7G:c=1",
+   "kind": "pool",
+   "params": {
+    "part": "q28",
+    "kind": "q28",
+    "variant": "rf",
+    "mode": "L-rf",
+    "tag": "A7G",
+    "c": 1,
+    "policy_seeds": [
+     0
+    ],
+    "horizon_min": 120,
+    "limit_s": 1800
+   },
+   "est_s": 2.336904761904762,
+   "status": "ok",
+   "wall_s": 10.507835607975721,
+   "peak_rss_mb": 153.77734375,
+   "runs": 1
+  },
+  {
+   "id": "s1:q28:var=vr:pol=A7G:c=1",
+   "kind": "pool",
+   "params": {
+    "part": "q28",
+    "kind": "q28",
+    "variant": "vr",
+    "mode": "L-vr",
+    "tag": "A7G",
+    "c": 1,
+    "policy_seeds": [
+     0
+    ],
+    "horizon_min": 120,
+    "limit_s": 1800
+   },
+   "est_s": 2.3190476190476192,
+   "status": "ok",
+   "wall_s": 13.722658165730536,
+   "peak_rss_mb": 161.34765625,
+   "runs": 1
+  },
+  {
+   "id": "s1:q28:var=rf:pol=Sublet:c=1",
+   "kind": "pool",
+   "params": {
+    "part": "q28",
+    "kind": "q28",
+    "variant": "rf",
+    "mode": "L-rf",
+    "tag": "Sublet",
+    "c": 1,
+    "policy_seeds": [
+     0
+    ],
+    "horizon_min": 120,
+    "limit_s": 1800
+   },
+   "est_s": 1.707142857142857,
+   "status": "ok",
+   "wall_s": 10.298461711965501,
+   "peak_rss_mb": 140.63671875,
+   "runs": 1
+  },
+  {
+   "id": "s1:q28:var=vr:pol=Sublet:c=1",
+   "kind": "pool",
+   "params": {
+    "part": "q28",
+    "kind": "q28",
+    "variant": "vr",
+    "mode": "L-vr",
+    "tag": "Sublet",
+    "c": 1,
+    "policy_seeds": [
+     0
+    ],
+    "horizon_min": 120,
+    "limit_s": 1800
+   },
+   "est_s": 1.6809523809523808,
+   "status": "ok",
+   "wall_s": 11.714637676253915,
+   "peak_rss_mb": 142.23828125,
+   "runs": 1
+  },
+  {
+   "id": "s1:q28:var=rf:pol=A7:c=1",
+   "kind": "pool",
+   "params": {
+    "part": "q28",
+    "kind": "q28",
+    "variant": "rf",
+    "mode": "L-rf",
+    "tag": "A7",
+    "c": 1,
+    "policy_seeds": [
+     0
+    ],
+    "horizon_min": 120,
+    "limit_s": 1800
+   },
+   "est_s": 0.7571428571428571,
+   "status": "ok",
+   "wall_s": 6.097375143319368,
+   "peak_rss_mb": 189.1875,
+   "runs": 1
+  },
+  {
+   "id": "s1:q28:var=vr:pol=A7:c=1",
+   "kind": "pool",
+   "params": {
+    "part": "q28",
+    "kind": "q28",
+    "variant": "vr",
+    "mode": "L-vr",
+    "tag": "A7",
+    "c": 1,
+    "policy_seeds": [
+     0
+    ],
+    "horizon_min": 120,
+    "limit_s": 1800
+   },
+   "est_s": 0.7511904761904762,
+   "status": "ok",
+   "wall_s": 7.1777793085202575,
+   "peak_rss_mb": 188.37109375,
+   "runs": 1
+  },
+  {
+   "id": "s1:q28:var=rf:pol=A6:c=1",
+   "kind": "pool",
+   "params": {
+    "part": "q28",
+    "kind": "q28",
+    "variant": "rf",
+    "mode": "L-rf",
+    "tag": "A6",
+    "c": 1,
+    "policy_seeds": [
+     0
+    ],
+    "horizon_min": 120,
+    "limit_s": 1800
+   },
+   "est_s": 0.6047619047619047,
+   "status": "ok",
+   "wall_s": 9.694178619422019,
+   "peak_rss_mb": 139.38671875,
+   "runs": 1
+  },
+  {
+   "id": "s1:q28:var=vr:pol=A6:c=1",
+   "kind": "pool",
+   "params": {
+    "part": "q28",
+    "kind": "q28",
+    "variant": "vr",
+    "mode": "L-vr",
+    "tag": "A6",
+    "c": 1,
+    "policy_seeds": [
+     0
+    ],
+    "horizon_min": 120,
+    "limit_s": 1800
+   },
+   "est_s": 0.5904761904761905,
+   "status": "ok",
+   "wall_s": 9.316825277172029,
+   "peak_rss_mb": 140.01171875,
+   "runs": 1
+  },
+  {
+   "id": "s1:q28:var=rf:pol=BL4:c=1",
+   "kind": "pool",
+   "params": {
+    "part": "q28",
+    "kind": "q28",
+    "variant": "rf",
+    "mode": "L-rf",
+    "tag": "BL4",
+    "c": 1,
+    "policy_seeds": [
+     0
+    ],
+    "horizon_min": 120,
+    "limit_s": 1800
+   },
+   "est_s": 0.35,
+   "status": "ok",
+   "wall_s": 1.6022340022027493,
+   "peak_rss_mb": 163.015625,
+   "runs": 1
+  },
+  {
+   "id": "s1:q28:var=vr:pol=BL4:c=1",
+   "kind": "pool",
+   "params": {
+    "part": "q28",
+    "kind": "q28",
+    "variant": "vr",
+    "mode": "L-vr",
+    "tag": "BL4",
+    "c": 1,
+    "policy_seeds": [
+     0
+    ],
+    "horizon_min": 120,
+    "limit_s": 1800
+   },
+   "est_s": 0.34523809523809523,
+   "status": "ok",
+   "wall_s": 1.5013140039518476,
+   "peak_rss_mb": 163.80859375,
+   "runs": 1
+  },
+  {
+   "id": "s1:q28:var=rf:pol=BL2:c=1",
+   "kind": "pool",
+   "params": {
+    "part": "q28",
+    "kind": "q28",
+    "variant": "rf",
+    "mode": "L-rf",
+    "tag": "BL2",
+    "c": 1,
+    "policy_seeds": [
+     0
+    ],
+    "horizon_min": 120,
+    "limit_s": 1800
+   },
+   "est_s": 0.30714285714285716,
+   "status": "ok",
+   "wall_s": 1.7282341234385967,
+   "peak_rss_mb": 139.8125,
+   "runs": 1
+  },
+  {
+   "id": "s1:q28:var=vr:pol=BL2:c=1",
+   "kind": "pool",
+   "params": {
+    "part": "q28",
+    "kind": "q28",
+    "variant": "vr",
+    "mode": "L-vr",
+    "tag": "BL2",
+    "c": 1,
+    "policy_seeds": [
+     0
+    ],
+    "horizon_min": 120,
+    "limit_s": 1800
+   },
+   "est_s": 0.3047619047619048,
+   "status": "ok",
+   "wall_s": 2.048103758133948,
+   "peak_rss_mb": 139.28125,
+   "runs": 1
+  },
+  {
+   "id": "s1:q28:var=default:pol=BL3:c=1",
+   "kind": "pool",
+   "params": {
+    "part": "q28",
+    "kind": "q28",
+    "variant": "default",
+    "mode": "L-tr",
+    "tag": "BL3",
+    "c": 1,
+    "policy_seeds": [
+     0
+    ],
+    "horizon_min": 120,
+    "limit_s": 1800
+   },
+   "est_s": 0.17857142857142855,
+   "status": "ok",
+   "wall_s": 1.8031552489846945,
+   "peak_rss_mb": 140.296875,
+   "runs": 1
+  },
+  {
+   "id": "s1:q28:var=rf:pol=BL3:c=1",
+   "kind": "pool",
+   "params": {
+    "part": "q28",
+    "kind": "q28",
+    "variant": "rf",
+    "mode": "L-rf",
+    "tag": "BL3",
+    "c": 1,
+    "policy_seeds": [
+     0
+    ],
+    "horizon_min": 120,
+    "limit_s": 1800
+   },
+   "est_s": 0.175,
+   "status": "ok",
+   "wall_s": 1.872790975496173,
+   "peak_rss_mb": 139.0078125,
+   "runs": 1
+  },
+  {
+   "id": "s1:q28:var=vr:pol=BL3:c=1",
+   "kind": "pool",
+   "params": {
+    "part": "q28",
+    "kind": "q28",
+    "variant": "vr",
+    "mode": "L-vr",
+    "tag": "BL3",
+    "c": 1,
+    "policy_seeds": [
+     0
+    ],
+    "horizon_min": 120,
+    "limit_s": 1800
+   },
+   "est_s": 0.175,
+   "status": "ok",
+   "wall_s": 1.7972249342128634,
+   "peak_rss_mb": 137.89453125,
+   "runs": 1
+  },
+  {
+   "id": "s1:q28:var=rf:pol=BL1:c=1",
+   "kind": "pool",
+   "params": {
+    "part": "q28",
+    "kind": "q28",
+    "variant": "rf",
+    "mode": "L-rf",
+    "tag": "BL1",
+    "c": 1,
+    "policy_seeds": [
+     0
+    ],
+    "horizon_min": 120,
+    "limit_s": 1800
+   },
+   "est_s": 0.14166666666666666,
+   "status": "ok",
+   "wall_s": 2.274194191209972,
+   "peak_rss_mb": 138.80078125,
+   "runs": 1
+  },
+  {
+   "id": "s1:q28:var=vr:pol=BL1:c=1",
+   "kind": "pool",
+   "params": {
+    "part": "q28",
+    "kind": "q28",
+    "variant": "vr",
+    "mode": "L-vr",
+    "tag": "BL1",
+    "c": 1,
+    "policy_seeds": [
+     0
+    ],
+    "horizon_min": 120,
+    "limit_s": 1800
+   },
+   "est_s": 0.14166666666666666,
+   "status": "ok",
+   "wall_s": 1.8584337830543518,
+   "peak_rss_mb": 139.7578125,
+   "runs": 1
+  },
+  {
+   "id": "s1:q28:var=rf:pol=BL5:c=1",
+   "kind": "pool",
+   "params": {
+    "part": "q28",
+    "kind": "q28",
+    "variant": "rf",
+    "mode": "L-rf",
+    "tag": "BL5",
+    "c": 1,
+    "policy_seeds": [
+     0
+    ],
+    "horizon_min": 120,
+    "limit_s": 1800
+   },
+   "est_s": 0.1357142857142857,
+   "status": "ok",
+   "wall_s": 1.7815095838159323,
+   "peak_rss_mb": 139.73828125,
+   "runs": 1
+  },
+  {
+   "id": "s1:q28:var=vr:pol=BL5:c=1",
+   "kind": "pool",
+   "params": {
+    "part": "q28",
+    "kind": "q28",
+    "variant": "vr",
+    "mode": "L-vr",
+    "tag": "BL5",
+    "c": 1,
+    "policy_seeds": [
+     0
+    ],
+    "horizon_min": 120,
+    "limit_s": 1800
+   },
+   "est_s": 0.13214285714285712,
+   "status": "ok",
+   "wall_s": 1.6931394319981337,
+   "peak_rss_mb": 139.07421875,
+   "runs": 1
+  }
+ ],
+ "instance_hashes": {
+  "q28:c=1": "fddc5752788e170ecd364592b0f94ae2631bc2acfb1e71aa32462e0be77b1273"
+ },
+ "design": {
+  "reduced": true,
+  "alignments": [
+   1
+  ],
+  "policy_seeds": [
+   0
+  ],
+  "horizon_min": 120
+ },
+ "parts": [
+  "q28"
+ ],
+ "reduced": true,
+ "B0_rule": "0.1*BL0a",
+ "inputs_sha256": {
+  "code/sim/configs/bench_e7f.json": "c34eee8133082cfe148d314b9209ea3d703c1e110f74c1372e4945cf25f952f0",
+  "code/sim/out/e7/main/summary.json": "6c20ec04a2819431dc9daefaceb54ff5f6dd4cc71d0896266b268de65fed89cb"
+ }
+}
