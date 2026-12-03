@@ -1,0 +1,27 @@
+Check,Part week,Part sens
+Runs of this study,"1,488",656
+Runs of a cap,"1,456",490
+CFB(T) equals the all-fallback run's bill (true/false/missing),1488/0/0,656/0/0
+a cap's CFB(T) equals the bound's (true/false/missing),1456/0/0,490/0/0
+X(T)=B(T) for the caps at X=B(t) (true/false/missing),832/0/0,280/0/0
+a cap's series B(t) equals the bound's (true/false/missing),1456/0/0,490/0/0
+The checks hold,yes,yes
+Sublet's runs,208,70
+certificates held,208,70
+envelope violations,0,0
+runs above the bound,0,0
+largest final excess (USD),-5340.87,0.00
+largest envelope (USD),0.00,0.00
+Reruns equal to the frozen runs,38 of 38 (largest difference 0); without a frozen run: 0; holds: yes,
+"R1: a cap at X=B(t) above the bound, Sublet never",holds: yes; 88 runs; Sublet 0 of 278,
+"R1: a cap at X=B(t) above the bound, Sublet never, Critical-ratio renting, cap B(t)","14 of 190 runs in scope; largest final 0.0217, run-time 0.0376",
+"R1: a cap at X=B(t) above the bound, Sublet never, Critical-ratio renting, latched cap B(t)","0 of 190 runs in scope; largest final -0.0368, run-time 0.0208",
+"R1: a cap at X=B(t) above the bound, Sublet never, Critical-ratio renting, slot-count cap B(t)","8 of 190 runs in scope; largest final 0.0007, run-time 0.0052",
+"R1: a cap at X=B(t) above the bound, Sublet never, Greedy renting, cap B(t)","66 of 190 runs in scope; largest final 0.0401, run-time 0.0402",
+"R2: Critical-ratio renting, cap 0 median r0≥0.95 under stress, Sublet's ≤0.79",holds: no; 0.734 against 0.720 over 80 cells,
+"R2: Critical-ratio renting, cap 0 median r0≥0.95 under stress, Sublet's ≤0.79, under L-eg",0.893 against 0.770,
+"R2: Critical-ratio renting, cap 0 median r0≥0.95 under stress, Sublet's ≤0.79, under L-ss",0.890 against 0.750,
+"R2: Critical-ratio renting, cap 0 median r0≥0.95 under stress, Sublet's ≤0.79, under L-co",0.774 against 0.729,
+"R2: Critical-ratio renting, cap 0 median r0≥0.95 under stress, Sublet's ≤0.79, under L-iid-0.05",0.556 against 0.557,
+"R2: Critical-ratio renting, cap 0 median r0≥0.95 under stress, Sublet's ≤0.79, under L-iid-0.2",0.600 against 0.597,
+R3: runs where a cap costs less than Sublet,"502 (Critical-ratio renting, cap 0: 100; Critical-ratio renting, cap 5%: 99; Critical-ratio renting, cap B(t): 75; Critical-ratio renting, latched cap B(t): 101; Critical-ratio renting, slot-count cap B(t): 79; Greedy renting, cap 0: 46; Greedy renting, cap B(t): 2)",

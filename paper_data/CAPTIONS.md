@@ -137,7 +137,7 @@ Every run of the held-out calibration, one line per fold, arm, policy and cell (
 
 ## s1v2_points.csv
 
-Sensitivity of Sublet per setting on weeks 301–304 (the trace lender, policy seed 0): the saving over each setting's all-fallback cost in overflow accounting, the median over the weeks and, for Sublet, its range; the margin, Greedy, back-off or RetroRenting-style, whichever costs less in the week, minus Sublet in percentage points of the all-fallback cost (positive when Sublet costs less), its median and range over the weeks without a missing run, and the weeks in which it is positive (a missing run counts as not); and the price of the guard, Sublet minus critical-ratio renting (median, percentage points). Default: the assumption's default setting; the columns ‘Default at bar end’ and ‘Setting at bar end’ mark with low and high the settings at the ends of the row's bar in the supplement's figure of Sublet's sensitivity (blank: not at an end), the default point being part of every bar. Rows in the order of the figure's panels, each sorted by span. The buffer quantile 0.999 and the rows L-rf and L-vr are the confirmation's runs. Every per-week value is in the data file s1v2_runs.csv.
+Sensitivity of Sublet per setting on weeks 301–304 (the trace lender, policy seed 0): the saving over each setting's all-fallback cost in overflow accounting, the median over the weeks and, for Sublet, its range; the margin, Greedy, back-off or RetroRenting-style, whichever costs less in the week, minus Sublet in percentage points of the all-fallback cost (positive when Sublet costs less), its median and range over the weeks without a missing run, and the weeks in which it is positive (a missing run counts as not); and the price of the guard, Sublet minus critical-ratio renting (median, percentage points). Default: the assumption's default setting; the columns ‘Default at bar end’ and ‘Setting at bar end’ mark with low and high the settings at the ends of the row's bar in the sensitivity tornado of these settings (Fig. 8 of the main text draws its ten widest rows; blank: not at an end), the default point being part of every bar. Rows in the order of the tornado's panels, (a) prices, costs and timing, (b) LLMs and demand, (c) lenders, contracts and stress, each sorted by span. The buffer quantile 0.999 and the rows L-rf and L-vr are the confirmation's runs. Every per-week value is in the data file s1v2_runs.csv.
 
 ## s1v2_w0.csv
 
@@ -368,3 +368,19 @@ Every run record of the spend caps, one line per part, point, lender, week and p
 - `cap_first_bind`: the first of them, a 0-based slot index (empty where the cap never bound)
 - `cap_latch_slot`: the slot at which the latched cap latched (CR-cap-B-latch only; empty where it never bound)
 - `r3_cell`: true where the run is a cap whose r0 is below Sublet's in the same part, point, lender and week (the cheaper runs of cap_margins.csv)
+
+## e11_scope.csv
+
+Scope runs of the guard study in the supplement's figure of the guard study, without the headroom (data file e11_headroom.csv). Each cell is the variant's median over the held-out cells, with the default's (1-min grid, α=0.40, default menu, same configuration seeds) in the column `<policy>, default configuration`. Slow grid: 5-min routing; 5-min notice: the default menu's contract with (τ,H)=(5,2) min replaced by a (5,5)-min one. Paired columns: the inner policy inside Algorithm 1 without projection (the one-way guard) and alone. Column Metric: rbest, the cost over the cheapest of greedy renting, per-borrower ski rental and the lagged RetroRenting-style rule under the trace lender; r0, the cost over all-fallback under the lender of column Lender (eager, or i.i.d. at p=0.05).
+
+## e11_headroom.csv
+
+The headroom of the scope runs of the guard study in the supplement's figure of the guard study (the other scope runs: data file e11_scope.csv). Each cell is the median over the held-out cells. Slow grid: 5-min routing. Paired columns: the inner policy inside Algorithm 1 without projection (the one-way guard) and alone. On the slow grid: the headroom h, LB over all-fallback (median, with its 95% interval in column ‘h 95% interval’), and the cost over LB (columns `Cost / LB, <policy>`), with LB the LP of the cohort MILP on the run's realized schedule (under the eager lender, of its site-merged relaxation), so these ratios bound those to OPT(σ,ω) from above.
+
+## e7v2_weeks.csv
+
+Every week of part main (weeks 301–316, policy seed 0): the cost over all-fallback under the trace lender, r0, and the worst cost over the five stress lenders, W0, of every policy of the confirmation, the ablations of critical-ratio renting and the transplants included, with the median over the weeks and its 95% week-bootstrap interval (descriptive). Column Metric names the row's quantity, r0 or W0.
+
+## cap_checks.csv
+
+The checks of the spend-cap runs: per part, the runs of this study and the per-run checks of its runs (true/false/missing), Sublet's certificate rows (its runs of both sources), the identity of this study's reruns of Sublet and critical-ratio renting with the frozen runs (equal as floats), and the readings R1 to R3, each reported whatever its outcome: R1 per cap at X=B(t), its runs in scope (on the confirmation weeks under the eleven lenders of W0+, at the sensitivity point ρ=16 under every lender) that end above the bound and are above it at some slot, and the largest final and run-time excess over CFB(T) among them; R2 per stress lender, the median r0 of the cap against Sublet's. A value that holds for both parts (the reruns and the readings) is in column Part week, with Part sens empty; a row whose Check names a cap or a lender after a reading gives that reading's value for it.

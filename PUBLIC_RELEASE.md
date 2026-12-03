@@ -19,7 +19,7 @@ The frozen analysis scripts named in the registrations are unchanged; their SHA-
 
 **Added.** `code/sim/out/ms7/menu_premium.json`: the per-contract prices and premiums of the end-to-end menu (the instance of `code/sim/configs/bench_e7f.json`), as computed by `run_premium` in `code/sim/sublet/experiments/e7h.py`. `code/sim/out/tests/ms9_test_runs.txt`: the test runs at the paper's code version that the supplement counts (in the development repository), and `code/sim/out/tests/public_test_runs.txt`: the quick suite on this repository, with the skips listed below. `code/theory_checks/c3/o1/audit/run_all.sh`: a runner of the audit checks in that folder (`b1`, `b1x`, `b2`, `b3`, `b5`), whose outputs it reproduces except the wall times.
 
-**Data files.** `paper_data/`: the data files of the supplementary material (CSV versions of the 40 tables that it does not print, one record per line with named columns, their captions in `CAPTIONS.md`, and the 12 per-run data files it names, whose columns `CAPTIONS.md` also lists; 53 files in all); see `README.md`.
+**Data files.** `paper_data/`: the data files of the supplementary material (CSV versions of the 44 tables that it does not print, one record per line with named columns, their captions in `CAPTIONS.md`, and the 12 per-run data files it names, whose columns `CAPTIONS.md` also lists; 57 files in all); see `README.md`.
 
 **Tests.** `code/sim/conftest.py` skips the tests that need files this release does not include; `code/sim/tests/public_release_skips.json` lists them with the reason.
 

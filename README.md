@@ -74,16 +74,17 @@ Some tests and the frozen rebuild compare against the manuscript sources, which 
 | Section of the supplement | Files |
 |---|---|
 | S-F.2, One Site | `e6a_cells.csv` (every cell of the protection heatmaps), `e6a_cells_summary.csv` (the cells above, at and below 1 per lender group, protected load time and stranding ratio) |
-| S-F.6, The Confirmation in Full | `e7v2_pareto.csv` (per-week Pareto front), `e7v2_seeds.csv` (policy seeds 1 and 2), `e7v2_table3_intervals.csv` (the medians behind the end-to-end table of the main text, with intervals), `e7v2_rc.csv` and `e7v2_rc_runs.csv` (revocation cost per policy and lender, and per run), `e7v2_crossings.csv` (first crossing of the all-fallback bill per week), `e7v2_boundary.csv`, `e7v2_lag.csv` and `e7v2_e5.csv` (boundary conditions, demand one slot late, redundancy menus), `fam_v2_instances.csv` (lower-bound family instances), `e7v2_grid.csv` and `e7v2_guard_study.csv` (development-exposed continuity runs) |
-| S-F.7, Demand One Slot Late | `lag_v2_policies.csv`, `lag_v2_modes.csv`, `lag_v2_margins.csv`, `lag_v2_runs.csv` |
-| S-F.8, Held-Out Calibration | `oos_margins.csv`, `oos_policies.csv`, `oos_sources.csv`, `oos_runs.csv` |
-| S-F.9, Sensitivity of Sublet | `s1v2_points.csv`, `s1v2_w0.csv`, `s1v2_runs.csv` |
-| S-F.10, Redundancy with Spares | `e5v2_costs.csv`, `e5v2_margins.csv`, `e5v2_runs.csv` |
-| S-F.11, Request-Level Replay | `e8v2_tiers.csv`, `e8v2_mooncake.csv`, `e8v2_cells.csv` |
-| S-F.12, Scaling | `e9v2_overhead.csv`, `e9v2_split.csv`, `e9v2_runs.csv` |
-| S-F.13 and S-F.14, Stronger Baselines and Stress Regimes | `e7r_tags.csv`, `e7r_margins.csv`, `e7r_grid.csv`, `e7r_modes.csv`, `e7r_stress.csv`, `baseline_study_runs.csv` |
-| S-F.15, Request-Level Replay with a Queue | `e8q_costs.csv`, `e8q_decomp.csv`, `e8q_cells.csv`, `e8q_latency.csv`, `e8q_latency_table.csv` |
-| S-F.16, Spend Caps | `cap_costs.csv`, `cap_margins.csv`, `cap_binds.csv`, `cap_modes.csv`, `cap_mode_margins.csv`, `cap_sens.csv`, `cap_runs.csv` |
+| S-F.3, The Guard | `e11_scope.csv` (the scope runs of the guard study), `e11_headroom.csv` (the headroom and cost over the lower bound per instance and lender) |
+| S-F.4, The Confirmation in Full | `e7v2_weeks.csv` (every policy's r0 and W0 in every confirmation week), `e7v2_pareto.csv` (per-week Pareto front), `e7v2_seeds.csv` (policy seeds 1 and 2), `e7v2_table3_intervals.csv` (the medians behind the end-to-end table of the main text, with intervals), `e7v2_rc.csv` and `e7v2_rc_runs.csv` (revocation cost per policy and lender, and per run), `e7v2_crossings.csv` (first crossing of the all-fallback bill per week), `e7v2_boundary.csv`, `e7v2_lag.csv` and `e7v2_e5.csv` (boundary conditions, demand one slot late, redundancy menus), `fam_v2_instances.csv` (lower-bound family instances), `e7v2_grid.csv` and `e7v2_guard_study.csv` (development-exposed continuity runs) |
+| S-F.5, Demand One Slot Late | `lag_v2_policies.csv`, `lag_v2_modes.csv`, `lag_v2_margins.csv`, `lag_v2_runs.csv` |
+| S-F.6, Held-Out Calibration | `oos_margins.csv`, `oos_policies.csv`, `oos_sources.csv`, `oos_runs.csv` |
+| S-F.7, Sensitivity of Sublet | `s1v2_points.csv`, `s1v2_w0.csv`, `s1v2_runs.csv` |
+| S-F.8, Redundancy with Spares | `e5v2_costs.csv`, `e5v2_margins.csv`, `e5v2_runs.csv` |
+| S-F.9, Request-Level Replay | `e8v2_tiers.csv`, `e8v2_mooncake.csv`, `e8v2_cells.csv` |
+| S-F.10, Scaling | `e9v2_overhead.csv`, `e9v2_split.csv`, `e9v2_runs.csv` |
+| S-F.11 and S-F.12, Stronger Baselines and Stress Regimes | `e7r_tags.csv`, `e7r_margins.csv`, `e7r_grid.csv`, `e7r_modes.csv`, `e7r_stress.csv`, `baseline_study_runs.csv` |
+| S-F.13, Request-Level Replay with a Queue | `e8q_costs.csv`, `e8q_decomp.csv`, `e8q_cells.csv`, `e8q_latency.csv`, `e8q_latency_table.csv` |
+| S-F.14, Spend Caps | `cap_checks.csv` (the per-part checks and readings), `cap_costs.csv`, `cap_margins.csv`, `cap_binds.csv`, `cap_modes.csv`, `cap_mode_margins.csv`, `cap_sens.csv`, `cap_runs.csv` |
 
 ## Registered analyses
 
@@ -97,13 +98,13 @@ The registration labels map to the code and to the supplement as follows (driver
 
 | Registration label | Driver and analysis | Outputs | Supplement |
 |---|---|---|---|
-| Confirmation | `e7h.py`, `ms5b_analysis.py` | `sublet_v2/` | S-E.9 (pre-registration), S-F.6 |
-| X1 | `e7c.py`, `e7c_analysis.py` | `e7c/` | S-F.7, Demand One Slot Late |
-| X2 | `e7o.py`, `e7o_analysis.py` | `e7o/` | S-F.8, Held-Out Calibration |
-| X3 | `s1v2.py`, `e5v2.py`, `e8v2.py`, `e9v2.py`, `ms7_sens_analysis.py` | `s1v2/`, `e5v2/`, `e8v2/`, `e9v2/` | S-F.9 to S-F.12 |
-| X4, X5 | `e7r.py`, `e7r_select.py`, `e7r_analysis.py` | `e7r/` | S-F.13, Stronger Baselines; S-F.14, Stress Regimes |
-| X6 | `e7b.py`, `e7b_analysis.py` | `e7b/` | S-F.16, Spend Caps |
-| X7 | `e8q.py`, `e8q_analysis.py` | `e8q/` | S-F.15, Request-Level Replay with a Queue |
+| Confirmation | `e7h.py`, `ms5b_analysis.py` | `sublet_v2/` | S-E.9 (pre-registration), S-F.4 |
+| X1 | `e7c.py`, `e7c_analysis.py` | `e7c/` | S-F.5, Demand One Slot Late |
+| X2 | `e7o.py`, `e7o_analysis.py` | `e7o/` | S-F.6, Held-Out Calibration |
+| X3 | `s1v2.py`, `e5v2.py`, `e8v2.py`, `e9v2.py`, `ms7_sens_analysis.py` | `s1v2/`, `e5v2/`, `e8v2/`, `e9v2/` | S-F.7 to S-F.10 |
+| X4, X5 | `e7r.py`, `e7r_select.py`, `e7r_analysis.py` | `e7r/` | S-F.11, Stronger Baselines; S-F.12, Stress Regimes |
+| X6 | `e7b.py`, `e7b_analysis.py` | `e7b/` | S-F.14, Spend Caps |
+| X7 | `e8q.py`, `e8q_analysis.py` | `e8q/` | S-F.13, Request-Level Replay with a Queue |
 
 These are public copies; every registered rule, parameter, cell and hash is unchanged. The `git_revision` and commit hashes recorded in the results refer to the authors' development repository, where the registrations were merged before the runs. A full run of a registered part starts only if its registration is at HEAD, the working tree is clean and the analysis script, on disk and at HEAD, has the registered SHA-256 (`--check-start` prints the gate's outcome). A clean clone of this repository meets these conditions, so the registered parts can be rerun here, in the order of their registration; a part that reads an earlier part's outputs (part `lag` of `e7c.py` after part `gate`, parts `confirm` and `eval` of `e7r.py` after part `tune` and its selection) needs that part rerun at the same commit first, and the records then carry this repository's revision. Only the pilot steps of `e7h.py`, whose gate needs the pilot's anchor commit in the history, do not run here. Every `--reduced` run works as usual. The frozen analysis scripts are byte-identical to the registered versions; their comments cite the authors' design notes, which are not part of this repository.
 
